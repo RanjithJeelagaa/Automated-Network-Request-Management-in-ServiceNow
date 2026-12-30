@@ -1,130 +1,31 @@
-# Automated Network Request Management System
+# Network request management in ServiceNow
 
-## 📌 Project Overview
+An employee needs a network device or service. This project shows how a single Service Catalog request moves through approval, creates work for Network Support and gives the employee a status to follow.
 
-The **Automated Network Request Management System** is a ServiceNow application developed to simplify and automate the process of requesting network devices and services through the Service Catalog.
+**[Watch the demonstration](7.%20Project%20Demonstration/Project%20Demonstration.mp4)** · [Read the project report](6.%20Project%20Documentation/Project%20Documentation.pdf) · [Review acceptance testing](5.%20Project%20Development%20Phase/UAT%20Report.pdf)
 
-Instead of manually handling requests, users can submit requests through the Service Portal, where approvals, task creation, and notifications are automatically managed using ServiceNow workflows.
+## Request lifecycle
 
----
-
-## 🎯 Objectives
-
-- Automate network device and service requests.
-- Reduce manual effort and approval delays.
-- Improve request tracking and transparency.
-- Provide a centralized platform for managing network requests.
-
----
-
-## 🚀 Features
-
-- Service Portal for users
-- Service Catalog Item
-- Dynamic Catalog Variables
-- Multi-level Approval Workflow
-- Automatic Task Creation
-- Assignment Groups
-- Email Notifications
-- Request Status Tracking
-- Reports and Dashboards
-
----
-
-## 🛠 Technologies Used
-
-- ServiceNow
-- Service Catalog
-- Flow Designer
-- Workflow
-- Business Rules
-- Client Scripts
-- UI Policies
-- Notifications
-- Assignment Groups
-- Reports & Dashboards
-
----
-
-## 📂 Project Structure
-
-```
-📁 Ideation Phase
-📁 Requirement Analysis
-📁 Project Design Phase
-📁 Project Planning Phase
-📁 Project Development Phase
-📁 Project Documentation
-📁 Project Demonstration
+```mermaid
+flowchart LR
+    A[Service Portal] --> B[Catalog request]
+    B --> C[Approval]
+    C -->|Approved| D[Network Support task]
+    D --> E[Completion and closure]
 ```
 
----
+The catalog form uses dynamic variables to collect request details. The workflow routes approvals and assigns fulfillment tasks. Notifications keep requesters informed, while reports give support teams a view of request status.
 
-## ⚙️ Workflow
+## Follow a requirement through the project
 
-1. User logs into the Service Portal.
-2. Opens the Network Request catalog item.
-3. Selects the required device or network service.
-4. Fills in the required information.
-5. Submits the request.
-6. Request is sent for approval.
-7. After approval:
-   - Tasks are automatically created.
-   - Assigned to the Network Support team.
-8. Network team completes the task.
-9. Request is closed after successful completion.
+| Question | Evidence |
+| --- | --- |
+| What problem do employees face? | [Problem statement](1.%20Ideation_Phase/Define%20the%20Problem%20Statement.pdf) and [empathy map](1.%20Ideation_Phase/Empathy%20Map%20Canvas.pdf) |
+| What should the system do? | [User stories and data flow](2.%20Requirement_Analysis/Data%20Flow%20Diagram%20and%20User%20Stories.pdf) |
+| How do the components fit together? | [Solution architecture](3.Project%20Design%20Phase/Solution%20Architecture.pdf) |
+| How was delivery organized? | [Project plan](4.Project%20Planning%20Phase/Project%20Planning.pdf) |
+| How was the workflow evaluated? | [Performance testing](5.%20Project%20Development%20Phase/Performance%20Testing.pdf) and [UAT report](5.%20Project%20Development%20Phase/UAT%20Report.pdf) |
 
----
+This repository contains project evidence and a recorded walkthrough. Recreating the workflow requires a ServiceNow instance. No importable update set is included.
 
-## 📸 Screenshots
-
-Add screenshots of:
-
-- Service Portal
-- Catalog Item
-- Request Form
-- Approval Workflow
-- Flow Designer
-- Task Creation
-- Reports/Dashboard
-
----
-
-## 🎥 Project Demonstration
-
-A project demonstration video is included in the **Project Demonstration** folder.
-
----
-
-## 📚 Learning Outcomes
-
-- Service Catalog Management
-- Flow Designer
-- Approval Workflows
-- Client Scripts
-- Business Rules
-- Notifications
-- Assignment Groups
-- Request Lifecycle Management
-
----
-
-## 👨‍💻 Author
-
-**Jeelaga Ranjith Kumar**
-
-B.Tech – Computer Science and Engineering (Data Science)
-
-KKR & KSR Institute of Technology and Sciences
-
----
-
-## ⭐ Future Enhancements
-
-- Asset Management Integration
-- CMDB Integration
-- SLA Management
-- Mobile Support
-- AI-based Request Recommendations
-- Performance Analytics Dashboard
-
+**Jeelaga Ranjith Kumar** · B.Tech, Computer Science and Engineering (Data Science) · KKR & KSR Institute of Technology and Sciences
